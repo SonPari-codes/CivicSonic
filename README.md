@@ -22,7 +22,7 @@ Built using a modular FastAPI backend, PostgreSQL with PostGIS for spatial stora
 ## Local Setup & Installation
 To run the backend application locally, follow these steps:
 
-1. **Configure the Database:** Spin up a cloud database on Supabase and enable the PostGIS extension[cite: 1, 5].
+1. **Configure the Database:** Spin up a cloud database on Supabase and enable the PostGIS extension.
 2. **Set Environment Variables:** Create a hidden `.env` file in your root directory and securely store your plain text `DATABASE_URL` string.
 3. **Install Dependencies:** Run the following command in your terminal to install the necessary spatial and server libraries:
    ```bash
