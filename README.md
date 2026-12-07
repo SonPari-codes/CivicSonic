@@ -4,7 +4,8 @@
 ---
 
 ## Project Overview & Features
-This project is a geographic information system (GIS) designed to report and visualize crime data seamlessly across any device. It utilizes a modular Python backend to validate incoming payloads and serve strict GeoJSON formatting directly to a responsive frontend map.
+Suraksha is a geographic information system (GIS) that enables citizens and analysts to report, store, and visualize location-based crime data on an interactive map.
+Built using a modular FastAPI backend, PostgreSQL with PostGIS for spatial storage, and Leaflet.js on the frontend, the platform validates incoming incident reports and serves real-time GeoJSON layers across desktop and mobile devices.
 
 ---
 
